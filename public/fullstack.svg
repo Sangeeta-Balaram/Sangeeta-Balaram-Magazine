@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <rect width="400" height="500" fill="#2D211D" rx="8"/>
+  <g transform="translate(80,100)" stroke="#e8dcc4" stroke-width="2" fill="none">
+    <rect x="0" y="0" width="240" height="40" rx="3"/>
+    <rect x="0" y="55" width="240" height="40" rx="3"/>
+    <rect x="0" y="110" width="240" height="40" rx="3"/>
+    <rect x="0" y="165" width="240" height="40" rx="3"/>
+    <rect x="0" y="220" width="240" height="40" rx="3"/>
+    <line x1="120" y1="0" x2="120" y2="260" stroke-dasharray="4 4" opacity="0.4"/>
+  </g>
+  <text x="200" y="420" text-anchor="middle" fill="#e8dcc4" font-family="serif" font-size="14" font-style="italic">&lt;/&gt; Full Stack</text>
+</svg>
